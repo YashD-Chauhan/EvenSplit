@@ -1,0 +1,6 @@
+{
+  "name": "EvenSplit — Group Trip Expense Calculator",
+  "description": "Split shared lodging, meals, and transit receipts across friends with live per-person balances and minimum-transfer settlement plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
